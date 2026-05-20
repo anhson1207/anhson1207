@@ -2,8 +2,8 @@
 
 # 👋 NGUYEN ANH SON
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=620&lines=Full-Stack+Web+Developer;React+%7C+Node.js+%7C+MongoDB+Builder;TypeScript+%26+Next.js+Learner;Coffee-Fueled+Code+Craftsman+%E2%98%95" alt="Typing SVG" />
-git init
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;Software+Engineer" alt="Typing SVG" />
+
 ### 🚀 Building scalable full-stack apps with modern technology
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/nguyen.son.120706/)
@@ -89,40 +89,6 @@ const anhSon = {
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anhson1207&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
-</div>
-
----
-
-## 🔝 Top Contributed Repos
-
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=anhson1207&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" />
-</div>
-
----
-
-## 💡 Dev Quote of the Day
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</div>
-
----
-
-<div align="center">
-
-### 🌊 Contribution Graph
-
-[![Anh Son's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=anhson1207&theme=tokyo-night&hide_border=true)](https://github.com/anhson1207)
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 Open to **Full-Stack opportunities**, **open-source collaborations**, and **knowledge sharing**.
@@ -135,7 +101,7 @@ Open to **Full-Stack opportunities**, **open-source collaborations**, and **know
 
 <div align="center">
 
-*"Turn coffee into code, and code into solutions ☕💻"*
+*"Practice makes perfect"*
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=anhson1207&style=flat-square&color=38b2ac)
 
