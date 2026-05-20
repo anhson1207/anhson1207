@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;Software+Engineer" alt="Typing SVG" />
 
-### 🚀 Building scalable full-stack apps with modern technology
+### 🚀 Building scalable full-stack web with modern technology
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/nguyen.son.120706/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/s%C6%A1n-nguy%E1%BB%85n-anh-76151b339/)
